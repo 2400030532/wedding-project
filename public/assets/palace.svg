@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#F9F5EE"/>
+      <stop offset="100%" stop-color="#F2E9E1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)" />
+  <g fill="#D4AF37" opacity="0.12">
+    <rect x="50" y="420" width="1100" height="280" rx="12" />
+    <path d="M200 420 L300 300 L400 420 Z" />
+    <path d="M500 420 L600 280 L700 420 Z" />
+    <path d="M800 420 L900 320 L1000 420 Z" />
+  </g>
+  <text x="60" y="120" font-family="Playfair Display, serif" font-size="42" fill="#B56A34">Heritage Palace</text>
+</svg>

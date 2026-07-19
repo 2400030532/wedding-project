@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background-color: theme('colors.ivory');
+  background-image: radial-gradient(rgba(0,0,0,0.01) 1px, transparent 1px), linear-gradient(90deg, rgba(212,175,55,0.02), rgba(181,106,52,0.02));
+  background-size: 20px 20px, 100% 100%;
+}
+
+.golden-text {
+  background: linear-gradient(90deg, #D4AF37, #B56A34);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Golden border utility */
+.golden-border {
+  box-shadow: 0 0 0 4px rgba(212,175,55,0.12) inset, 0 6px 30px rgba(0,0,0,0.06);
+  border-radius: 1rem;
+  border: 1px solid rgba(181,106,52,0.08);
+}
+
+/* Floating petals animation */
+.petal {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  background: radial-gradient(circle at 40% 35%, #F6B26B, #E67A6B);
+  border-radius: 50% 20% 50% 20% / 40% 60% 40% 60%;
+  opacity: 0.9;
+  transform: rotate(20deg);
+  pointer-events: none;
+  animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) rotate(0deg); opacity: 0.95 }
+  50% { opacity: 0.8 }
+  100% { transform: translateY(-420px) rotate(180deg); opacity: 0 }
+}
+
+.mandala-decor { position: absolute; right: -80px; top: -80px; width: 360px; opacity: 0.12; }
+
